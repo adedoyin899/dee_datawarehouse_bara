@@ -5,7 +5,11 @@ DDL Script: Create Silver Tables
 Script Purpose:
     This script creates tables in the 'silver' schema, dropping existing tables 
     if they already exist.
-	  Run this script to re-define the DDL structure of 'bronze' Tables
+	  Run this script to re-define the DDL structure of 'silver' Tables
+Also we are adding some metadata columns to monitor logs eg dwh_create_date = record load timsetamp i.e date created
+other examples of metadata columns from the datawarehouse are update_date, source_system (origin system of the record
+and file_location (file source fo the record)
+
 ===============================================================================
 */
 
